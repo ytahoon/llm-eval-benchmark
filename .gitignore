@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+**pycache**/
+*.pyc
+results/*.csv
+!results/.gitkeep
+!results/sample_phase1_results.csv
+scored_results/*.csv
+!scored_results/.gitkeep
+!scored_results/sample_scored_results.csv
